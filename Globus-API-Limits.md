@@ -1,0 +1,1 @@
+See https://docs.globus.org/faq/transfer-sharing/#are_there_any_limits_on_using_the_file_transfer_service
